@@ -3,7 +3,7 @@ export const siteConfig = {
   legalName: "TataSis — Digital Systems & Technology",
   tagline: "Building Ideas into Intelligent Systems.",
   description:
-    "TataSis creates structured, integrated, and practical digital solutions for businesses and organizations.",
+    "TataSis membantu bisnis dan organisasi merancang solusi digital yang terstruktur, saling terhubung, dan praktis digunakan.",
   whatsapp: "",
   email: "",
   instagram: "",

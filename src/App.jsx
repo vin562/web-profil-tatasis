@@ -33,7 +33,7 @@ function Logo({ light = false, onLight = false }) {
       : "logo-tatasis-main.png"
 
   return (
-    <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="TataSis home">
+    <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="Beranda TataSis">
       <img
         className="logo-image"
         src={`${import.meta.env.BASE_URL}${logoFile}`}
@@ -66,25 +66,25 @@ function App() {
     const form = event.currentTarget
     if (!form.checkValidity()) {
       form.reportValidity()
-      setFormStatus("Please complete the required fields.")
+      setFormStatus("Mohon lengkapi semua kolom yang wajib diisi.")
       return
     }
     const data = new FormData(form)
     const message = [
-      "Hello TataSis,",
-      `My name is ${data.get("name")}.`,
+      "Halo TataSis,",
+      `Nama: ${data.get("name")}`,
       `Email: ${data.get("email")}`,
-      `WhatsApp: ${data.get("phone")}`,
-      `Service: ${data.get("service")}`,
-      `Need: ${data.get("message")}`,
+      `Nomor WhatsApp: ${data.get("phone")}`,
+      `Layanan yang dibutuhkan: ${data.get("service")}`,
+      `Kebutuhan: ${data.get("message")}`,
     ].join("\n")
 
     if (!siteConfig.whatsapp) {
-      setFormStatus("Your request is ready. WhatsApp configuration is still required before submission.")
+      setFormStatus("Permintaan Anda sudah siap, tetapi nomor WhatsApp TataSis belum tersedia untuk mengirimkannya.")
       return
     }
     window.open(`${whatsappUrl}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer")
-    setFormStatus("Opening WhatsApp with your consultation details.")
+    setFormStatus("WhatsApp dibuka dengan detail permintaan konsultasi Anda.")
     form.reset()
   }
 
@@ -96,13 +96,13 @@ function App() {
           <button
             className={`menu-button ${menuOpen ? "is-open" : ""}`}
             type="button"
-            aria-label="Toggle navigation"
+            aria-label="Buka atau tutup navigasi"
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
           >
             <span /><span /><span />
           </button>
-          <nav className={menuOpen ? "nav-open" : ""} aria-label="Primary navigation">
+          <nav className={menuOpen ? "nav-open" : ""} aria-label="Navigasi utama">
             {navigation.map(([label, id]) => (
               <a key={id} href={`#${id}`} onClick={closeMenu}>{label}</a>
             ))}
@@ -120,18 +120,18 @@ function App() {
             <div className="hero-copy">
               <div className="eyebrow"><span />Digital systems & technology</div>
               <h1>Building Ideas into <em>Intelligent Systems.</em></h1>
-              <p>We transform ideas into meaningful digital solutions through technology, creativity, and integrated systems.</p>
+              <p>Kami membantu mewujudkan kebutuhan bisnis menjadi solusi digital yang praktis—mulai dari website hingga sistem yang memudahkan pekerjaan sehari-hari.</p>
               <div className="hero-actions">
                 <a className="button" href="#services">Explore Our Services <Icon name="arrow" size={18} /></a>
                 <a className="button button-ghost" href="#contact">Let&apos;s Work Together</a>
               </div>
               <div className="hero-meta">
-                <div><strong>4</strong><span>Core capabilities</span></div>
-                <div><strong>∞</strong><span>Possibilities to build</span></div>
+                <div><strong>4</strong><span>Bidang layanan utama</span></div>
+                <div><strong>∞</strong><span>Peluang untuk dikembangkan</span></div>
               </div>
             </div>
 
-            <div className="hero-visual" aria-label="Abstract visualization of integrated digital systems">
+            <div className="hero-visual" aria-label="Ilustrasi sistem digital yang saling terhubung">
               <div className="orbital orbital-one" />
               <div className="orbital orbital-two" />
               <div className="system-core">
@@ -144,15 +144,15 @@ function App() {
               </div>
               <div className="floating-card card-a">
                 <span className="card-icon"><Icon name="network" size={19}/></span>
-                <div><small>Connected</small><strong>Digital systems</strong></div>
+                <div><small>Terhubung</small><strong>Sistem digital</strong></div>
               </div>
               <div className="floating-card card-b">
                 <span className="card-icon"><Icon name="chip" size={19}/></span>
-                <div><small>Automation</small><strong>Smart devices</strong></div>
+                <div><small>IoT &amp; automasi</small><strong>Perangkat pintar</strong></div>
               </div>
               <div className="floating-card card-c">
                 <span className="card-icon"><Icon name="grid" size={19}/></span>
-                <div><small>Structured</small><strong>Web solutions</strong></div>
+                <div><small>Terstruktur</small><strong>Solusi web</strong></div>
               </div>
             </div>
           </div>
@@ -165,17 +165,17 @@ function App() {
               <h2>Technology Built Around <em>Your Ideas.</em></h2>
             </div>
             <div className="about-copy">
-              <p className="lead">TataSis is a digital technology initiative focused on creating structured, integrated, and practical solutions.</p>
-              <p>We help businesses and organizations turn ideas into meaningful digital experiences. Our approach combines clear planning, thoughtful interfaces, and technology that fits the problem.</p>
+              <p className="lead">TataSis membantu bisnis dan organisasi menemukan solusi digital yang terstruktur, saling terhubung, dan praktis digunakan.</p>
+              <p>Kami mendengarkan kebutuhan Anda, menyusun rencana yang jelas, lalu merancang solusi yang sesuai—baik berupa website, aplikasi, maupun sistem yang membantu pekerjaan sehari-hari.</p>
             </div>
             <div className="founders">
               <article>
                 <div className="founder-avatar" aria-hidden="true">A</div>
-                <div><small>Founder</small><strong>Arvin</strong></div>
+                <div><small>Pendiri</small><strong>Arvin</strong></div>
               </article>
               <article>
                 <div className="founder-avatar" aria-hidden="true">P</div>
-                <div><small>Founder</small><strong>Padill</strong></div>
+                <div><small>Pendiri</small><strong>Padill</strong></div>
               </article>
             </div>
           </div>
@@ -188,7 +188,7 @@ function App() {
                 <div className="section-label"><span>02</span> Our Services</div>
                 <h2>Technology Solutions for <em>Your Next Step.</em></h2>
               </div>
-              <p>Four connected capability areas, designed to move from ideas to useful digital systems.</p>
+              <p>Empat bidang layanan untuk membantu mengubah kebutuhan Anda menjadi solusi digital yang berguna.</p>
             </div>
             <div className="service-grid">
               {services.map((service) => (
@@ -202,7 +202,7 @@ function App() {
                   <ul>
                     {service.items.map((item) => <li key={item}>{item}</li>)}
                   </ul>
-                  <a href="#contact" aria-label={`Discuss ${service.title}`}>
+                  <a href="#contact" aria-label={`Diskusikan layanan ${service.title}`}>
                     Discuss this service <Icon name="arrow" size={17}/>
                   </a>
                 </article>
@@ -216,7 +216,7 @@ function App() {
             <div className="why-copy">
               <div className="section-label section-label-light"><span>03</span> Our Principles</div>
               <h2>Why Work With <em>TataSis?</em></h2>
-              <p>A practical partnership built around clarity, structure, and useful technology.</p>
+              <p>Anda mendapat proses kerja yang terarah, komunikasi yang jelas, dan teknologi yang dipilih sesuai kebutuhan.</p>
             </div>
             <div className="value-grid">
               {values.map(([icon, title, description], index) => (
@@ -238,13 +238,13 @@ function App() {
                 <div className="section-label"><span>04</span> Portfolio</div>
                 <h2>Selected Works <em>& Projects.</em></h2>
               </div>
-              <p>Project placeholders ready to be replaced as real work becomes available.</p>
+              <p>Contoh berikut menggambarkan jenis solusi yang dapat dikembangkan; semuanya merupakan konsep, bukan proyek klien yang telah dikerjakan.</p>
             </div>
             <div className="portfolio-grid">
               {portfolio.map((project, index) => (
                 <article className={`project-card project-${index + 1}`} key={project.title}>
                   <div className={`project-preview preview-${project.accent}`}>
-                    <span className="preview-label">Concept preview</span>
+                    <span className="preview-label">Pratinjau konsep</span>
                     <div className="browser-ui">
                       <div className="browser-bar"><i/><i/><i/></div>
                       <div className="browser-body">
@@ -258,7 +258,7 @@ function App() {
                   </div>
                   <div className="project-info">
                     <div><small>{project.category}</small><h3>{project.title}</h3></div>
-                    <a href="#contact" aria-label={`Discuss a project similar to ${project.title}`}><Icon name="arrow" size={20}/></a>
+                    <a href="#contact" aria-label={`Diskusikan solusi seperti ${project.title}`}><Icon name="arrow" size={20}/></a>
                   </div>
                   <p>{project.description}</p>
                   <div className="tech-list">{project.tech.map((item) => <span key={item}>{item}</span>)}</div>
@@ -275,7 +275,7 @@ function App() {
                 <div className="section-label"><span>05</span> Working Process</div>
                 <h2>From Ideas to <em>Real Solutions.</em></h2>
               </div>
-              <p>A clear six-step process keeps decisions, design, and delivery connected.</p>
+              <p>Enam tahapan kerja membantu menjaga kebutuhan, rancangan, dan hasil tetap sejalan.</p>
             </div>
             <div className="process-grid">
               {process.map(([number, title, description]) => (
@@ -297,7 +297,7 @@ function App() {
               <h2>Have an Idea? <em>Let&apos;s Build It Together.</em></h2>
             </div>
             <div>
-              <p>Tell us what you need. We&apos;ll help you explore the right digital solution for your business.</p>
+              <p>Ceritakan kebutuhan Anda. Kami akan membantu mencari solusi digital yang sesuai untuk bisnis Anda.</p>
               <a className="button" href="#contact">Start a Project <Icon name="arrow" size={18}/></a>
             </div>
           </div>
@@ -308,39 +308,39 @@ function App() {
             <div className="contact-info">
               <div className="section-label"><span>06</span> Contact</div>
               <h2>Let&apos;s Talk About <em>Your Next Project.</em></h2>
-              <p>Share a little context about your idea. We&apos;ll start from the problem you want to solve.</p>
+              <p>Ceritakan kebutuhan atau kendala yang ingin Anda atasi. Kita mulai dengan memahami masalahnya dan menentukan langkah yang tepat.</p>
               <div className="contact-links">
                 <a href={whatsappUrl} target={siteConfig.whatsapp ? "_blank" : undefined} rel="noreferrer">
                   <span><Icon name="phone" size={20}/></span>
-                  <div><small>WhatsApp</small><strong>{siteConfig.whatsapp || "Configure WhatsApp number"}</strong></div>
+                  <div><small>WhatsApp</small><strong>{siteConfig.whatsapp || "Nomor WhatsApp belum tersedia"}</strong></div>
                 </a>
                 <a href={siteConfig.email ? `mailto:${siteConfig.email}` : "#contact"}>
                   <span><Icon name="mail" size={20}/></span>
-                  <div><small>Email</small><strong>{siteConfig.email || "Configure email address"}</strong></div>
+                  <div><small>Email</small><strong>{siteConfig.email || "Alamat email belum tersedia"}</strong></div>
                 </a>
               </div>
               <div className="social-links">
-                {siteConfig.instagram ? <a href={siteConfig.instagram} target="_blank" rel="noreferrer">Instagram</a> : <span>Instagram: Not configured</span>}
-                {siteConfig.linkedin ? <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">LinkedIn</a> : <span>LinkedIn: Not configured</span>}
+                {siteConfig.instagram ? <a href={siteConfig.instagram} target="_blank" rel="noreferrer">Instagram</a> : <span>Instagram belum tersedia</span>}
+                {siteConfig.linkedin ? <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">LinkedIn</a> : <span>LinkedIn belum tersedia</span>}
               </div>
             </div>
 
             <form className="contact-form" onSubmit={handleSubmit} noValidate>
               <div className="form-row">
-                <label>Nama <input name="name" type="text" required placeholder="Your name" /></label>
-                <label>Email <input name="email" type="email" required placeholder="you@company.com" /></label>
+                <label>Nama <input name="name" type="text" required placeholder="Nama Anda" /></label>
+                <label>Email <input name="email" type="email" required placeholder="nama@perusahaan.com" /></label>
               </div>
               <div className="form-row">
                 <label>Nomor WhatsApp <input name="phone" type="tel" required placeholder="+62..." /></label>
                 <label>Jenis layanan
                   <select name="service" required defaultValue="">
-                    <option value="" disabled>Select a service</option>
+                    <option value="" disabled>Pilih layanan</option>
                     {services.map((service) => <option key={service.title}>{service.title}</option>)}
                   </select>
                 </label>
               </div>
-              <label>Deskripsi kebutuhan <textarea name="message" required rows="5" placeholder="Tell us about your idea or challenge..." /></label>
-              <button className="button form-button" type="submit">Send Consultation Request <Icon name="arrow" size={18}/></button>
+              <label>Deskripsi kebutuhan <textarea name="message" required rows="5" placeholder="Ceritakan kebutuhan atau kendala yang ingin Anda atasi..." /></label>
+              <button className="button form-button" type="submit">Kirim Permintaan Konsultasi <Icon name="arrow" size={18}/></button>
               <p className={`form-status ${formStatus ? "visible" : ""}`} role="status">{formStatus}</p>
             </form>
           </div>
@@ -352,7 +352,7 @@ function App() {
           <div className="footer-main">
             <div className="footer-brand">
               <Logo light />
-              <p>Structured, integrated digital systems for businesses and organizations.</p>
+              <p>Sistem digital yang terstruktur dan saling terhubung untuk membantu bisnis dan organisasi.</p>
             </div>
             <div className="footer-column">
               <strong>Navigation</strong>
@@ -364,12 +364,12 @@ function App() {
             </div>
             <div className="footer-column">
               <strong>Contact</strong>
-              <span>{siteConfig.email || "Email not configured"}</span>
-              <span>{siteConfig.whatsapp || "WhatsApp not configured"}</span>
+              <span>{siteConfig.email || "Email belum tersedia"}</span>
+              <span>{siteConfig.whatsapp || "WhatsApp belum tersedia"}</span>
             </div>
           </div>
           <div className="footer-bottom">
-            <span>© 2026 TataSis. All rights reserved.</span>
+            <span>© 2026 TataSis. Hak cipta dilindungi.</span>
             <span>Digital Systems & Technology</span>
           </div>
         </div>
