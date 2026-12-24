@@ -10,13 +10,7 @@
 .header-scrolled { height: 68px; background: rgba(255,255,255,.96); color: var(--navy); box-shadow: 0 8px 30px rgba(10,25,49,.08); backdrop-filter: blur(12px); }
 .nav-wrap { display: flex; align-items: center; height: 100%; }
 .logo { display: inline-flex; align-items: center; }
-.logo-image { display: block; width: 250px; height: auto; }
-.logo-mark { position: relative; display: grid; width: 30px; height: 30px; place-items: center; }
-.logo-mark i { position: absolute; width: 21px; height: 7px; border: 2px solid var(--blue); border-radius: 50%; transform: rotate(-30deg); }
-.logo-mark i:nth-child(2) { transform: rotate(90deg); }
-.logo-mark i:nth-child(3) { transform: rotate(210deg); }
-.logo-light { color: var(--white); }
-.logo-light .logo-mark i { border-color: var(--cyan); }
+.logo-image { display: block; width: 185px; height: auto; }
 .nav-wrap nav { display: flex; gap: 30px; margin-left: auto; margin-right: 32px; }
 .nav-wrap nav a { position: relative; font-size: 13px; font-weight: 700; }
 .nav-wrap nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -8px; height: 2px; background: var(--blue); transition: right .2s ease; }
@@ -148,7 +142,7 @@
 
 @media (max-width: 760px) {
   .container { width: calc(100% - 32px); }.header { height: 68px; }.header-scrolled { height: 64px; }
-  .logo-image { width: 190px; }
+  .logo-image { width: 145px; }
   .menu-button { display: flex; width: 44px; height: 44px; margin-left: auto; flex-direction: column; justify-content: center; align-items: center; gap: 5px; border: 0; background: transparent; }.menu-button span { width: 20px; height: 2px; background: var(--navy); transition: transform .2s ease, opacity .2s ease; }.menu-button.is-open span:first-child { transform: translateY(7px) rotate(45deg); }.menu-button.is-open span:nth-child(2) { opacity: 0; }.menu-button.is-open span:last-child { transform: translateY(-7px) rotate(-45deg); }
   .nav-wrap nav { position: absolute; display: none; left: 16px; right: 16px; top: 62px; margin: 0; padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); box-shadow: 0 18px 40px rgba(10,25,49,.12); }.nav-wrap nav.nav-open { display: flex; flex-direction: column; }.nav-wrap nav a { padding: 7px 4px; }
   .hero { min-height: 780px; }.hero-layout { min-height: 780px; grid-template-columns: 1fr; align-content: start; padding-top: 125px; }.hero h1 { max-width: 520px; font-size: clamp(44px, 13vw, 62px); letter-spacing: -3.5px; }.hero-copy > p { max-width: 520px; font-size: 15px; }.hero-meta { margin-top: 28px; }
