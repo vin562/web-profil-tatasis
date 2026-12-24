@@ -27,10 +27,10 @@ function Icon({ name, size = 24 }) {
 
 function Logo({ light = false, onLight = false }) {
   const logoFile = light
-    ? "logo-master.png"
+    ? "logo-tatasis-main.png"
     : onLight
-      ? "logo-master-dark.png"
-      : "logo-master.png"
+      ? "logo-tatasis-dark.png"
+      : "logo-tatasis-main.png"
 
   return (
     <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="TataSis home">
