@@ -25,12 +25,18 @@ function Icon({ name, size = 24 }) {
   )
 }
 
-function Logo({ light = false }) {
+function Logo({ light = false, onLight = false }) {
+  const logoFile = light
+    ? "logo-master.png"
+    : onLight
+      ? "logo-master-dark.png"
+      : "logo-master.png"
+
   return (
     <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="TataSis home">
       <img
         className="logo-image"
-        src={`${import.meta.env.BASE_URL}${light ? "logo-horizontal-light.svg" : "logo-horizontal.svg"}`}
+        src={`${import.meta.env.BASE_URL}${logoFile}`}
         alt="TataSis — Digital Systems & Technology"
       />
     </a>
@@ -86,7 +92,7 @@ function App() {
     <>
       <header className={`header ${scrolled ? "header-scrolled" : ""}`}>
         <div className="container nav-wrap">
-          <Logo />
+          <Logo onLight={scrolled} />
           <button
             className={`menu-button ${menuOpen ? "is-open" : ""}`}
             type="button"
