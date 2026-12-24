@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0A1931"/>
-  <g fill="none" stroke="#48CAE4" stroke-width="4">
-    <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)"/>
-    <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(90 32 32)"/>
-    <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(210 32 32)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220">
+  <rect width="180" height="220" rx="28" fill="#0A1931"/>
+  <g transform="translate(7 -8) scale(.92)">
+    <path d="M18 58 90 18l72 40v28l-72-40-72 40Z" fill="#48CAE4"/>
+    <path d="M18 58l32 18v92l-32-18Z" fill="#48CAE4"/>
+    <path d="M50 76 90 54l72 40v30l-72-40Z" fill="#0077B6"/>
+    <path d="M90 84l72 40v30l-72-40Z" fill="#48CAE4"/>
+    <path d="M90 114v30l72 40v30l-72-40-72-40v-30l72 40Z" fill="#0077B6"/>
+    <path d="M18 144l72 40 72-40v30l-72 40-72-40Z" fill="#48CAE4"/>
   </g>
 </svg>

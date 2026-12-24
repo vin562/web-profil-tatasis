@@ -28,10 +28,11 @@ function Icon({ name, size = 24 }) {
 function Logo({ light = false }) {
   return (
     <a className={`logo ${light ? "logo-light" : ""}`} href="#home" aria-label="TataSis home">
-      <span className="logo-mark" aria-hidden="true">
-        <i /><i /><i />
-      </span>
-      <span>TataSis</span>
+      <img
+        className="logo-image"
+        src={`${import.meta.env.BASE_URL}${light ? "logo-horizontal-light.svg" : "logo-horizontal.svg"}`}
+        alt="TataSis — Digital Systems & Technology"
+      />
     </a>
   )
 }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" role="img" aria-label="TataSis logo mark">
+  <path d="M18 58 90 18l72 40v28l-72-40-72 40Z" fill="#48CAE4"/>
+  <path d="M18 58l32 18v92l-32-18Z" fill="#48CAE4"/>
+  <path d="M50 76 90 54l72 40v30l-72-40Z" fill="#0077B6"/>
+  <path d="M90 84l72 40v30l-72-40Z" fill="#48CAE4"/>
+  <path d="M90 114v30l72 40v30l-72-40-72-40v-30l72 40Z" fill="#0077B6"/>
+  <path d="M18 144l72 40 72-40v30l-72 40-72-40Z" fill="#48CAE4"/>
+  <path d="M90 114l72 40v30l-72-40Z" fill="#0F4C81"/>
+</svg>

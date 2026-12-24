@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-label="TataSis Digital Systems and Technology">
+  <g transform="translate(8 10) scale(.86)">
+    <path d="M18 58 90 18l72 40v28l-72-40-72 40Z" fill="#48CAE4"/>
+    <path d="M18 58l32 18v92l-32-18Z" fill="#48CAE4"/>
+    <path d="M50 76 90 54l72 40v30l-72-40Z" fill="#0077B6"/>
+    <path d="M90 84l72 40v30l-72-40Z" fill="#48CAE4"/>
+    <path d="M90 114v30l72 40v30l-72-40-72-40v-30l72 40Z" fill="#0077B6"/>
+    <path d="M18 144l72 40 72-40v30l-72 40-72-40Z" fill="#48CAE4"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="176" y="128" fill="#FFFFFF" font-size="92" font-weight="800" letter-spacing="-4">Tata<tspan fill="#48CAE4">Sis</tspan></text>
+    <text x="180" y="166" fill="#FFFFFF" font-size="22" font-weight="800" letter-spacing="1.4">DIGITAL SYSTEMS &amp; TECHNOLOGY</text>
+  </g>
+</svg>

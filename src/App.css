@@ -9,7 +9,8 @@
 }
 .header-scrolled { height: 68px; background: rgba(255,255,255,.96); box-shadow: 0 8px 30px rgba(10,25,49,.08); backdrop-filter: blur(12px); }
 .nav-wrap { display: flex; align-items: center; height: 100%; }
-.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 800; letter-spacing: -.7px; }
+.logo { display: inline-flex; align-items: center; }
+.logo-image { display: block; width: 210px; height: auto; }
 .logo-mark { position: relative; display: grid; width: 30px; height: 30px; place-items: center; }
 .logo-mark i { position: absolute; width: 21px; height: 7px; border: 2px solid var(--blue); border-radius: 50%; transform: rotate(-30deg); }
 .logo-mark i:nth-child(2) { transform: rotate(90deg); }
